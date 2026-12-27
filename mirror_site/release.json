@@ -1,1 +1,8 @@
-{"release": null}
+{
+  "release": {
+    "version": "3.5.0",
+    "build": 8,
+    "mirror_feed": "https://shiftpay-pro-updates.onrender.com/update-manifest.json",
+    "public_key": "LF5DLJQXcZRyIEcVkf6+NZ2lsml9Ff8TQiCuwTIbxDw="
+  }
+}
