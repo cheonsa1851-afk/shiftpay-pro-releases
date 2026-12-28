@@ -1,7 +1,7 @@
 {
   "release": {
-    "version": "3.6.3",
-    "build": 21,
+    "version": "3.6.4",
+    "build": 22,
     "mirror_feed": "https://shiftpay-pro-updates.onrender.com/update-manifest.json",
     "public_key": "LF5DLJQXcZRyIEcVkf6+NZ2lsml9Ff8TQiCuwTIbxDw="
   }
